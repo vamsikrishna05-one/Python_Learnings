@@ -1,7 +1,3 @@
-# Problem: Return True if any value appears at least twice.
-# A set stores values already seen.
-# Time: O(n) average | Space: O(n)
-
 def contains_duplicate(nums):
     seen = set()
 
@@ -14,6 +10,6 @@ def contains_duplicate(nums):
     return False
 
 
-print(contains_duplicate([1, 2, 3, 1]))  # True
-print(contains_duplicate([1, 2, 3, 4]))  # False
-print(contains_duplicate([]))           # False
+print(contains_duplicate([1, 2, 3, 1]))
+print(contains_duplicate([1, 2, 3, 4]))
+print(contains_duplicate([]))

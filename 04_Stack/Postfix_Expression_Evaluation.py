@@ -1,8 +1,3 @@
-# Problem: Evaluate a postfix (Reverse Polish) arithmetic expression.
-# Operators follow their two operands; a stack stores intermediate values.
-# Enter tokens separated by spaces, for example: "5 2 - 3 *".
-# Time: O(n) | Space: O(n)
-
 def evaluate_postfix(expression):
     stack = []
 
@@ -35,5 +30,5 @@ def evaluate_postfix(expression):
     return int(result) if result.is_integer() else result
 
 
-print(evaluate_postfix("5 2 - 3 *"))  # 9
-print(evaluate_postfix("8 2 / 3 +"))  # 7.0
+print(evaluate_postfix("5 2 - 3 *"))
+print(evaluate_postfix("8 2 / 3 +"))

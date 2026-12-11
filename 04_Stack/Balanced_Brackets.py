@@ -1,7 +1,3 @@
-# Problem: Check whether brackets are correctly matched and nested.
-# Stack: the most recently opened bracket must close first.
-# Time: O(n) | Space: O(n)
-
 def balanced_brackets(expression):
     stack = []
     pairs = {')': '(', ']': '[', '}': '{'}
@@ -17,7 +13,7 @@ def balanced_brackets(expression):
     return len(stack) == 0
 
 
-print(balanced_brackets("([]){}"))  # True
-print(balanced_brackets("([)]"))    # False
-print(balanced_brackets("((("))     # False
-print(balanced_brackets(""))        # True
+print(balanced_brackets("([]){}"))
+print(balanced_brackets("([)]"))
+print(balanced_brackets("((("))
+print(balanced_brackets(""))

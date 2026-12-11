@@ -1,7 +1,3 @@
-# Problem: Find the pivot index of an array.
-# A pivot index has equal sums on its left and right.
-# Time: O(n) | Space: O(1)
-
 def pivot_index(nums):
     total = sum(nums)
     left_sum = 0
@@ -17,6 +13,6 @@ def pivot_index(nums):
     return -1
 
 
-print(pivot_index([1, 7, 3, 6, 5, 6]))  # 3
-print(pivot_index([1, 2, 3]))          # -1
-print(pivot_index([2, 1, -1]))         # 0
+print(pivot_index([1, 7, 3, 6, 5, 6]))
+print(pivot_index([1, 2, 3]))
+print(pivot_index([2, 1, -1]))

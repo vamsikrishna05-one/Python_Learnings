@@ -1,7 +1,3 @@
-# Problem: Find the length of the longest substring without repeated characters.
-# Sliding window + set.
-# Time: O(n) | Space: O(min(n, character set size))
-
 def longest_substring(s):
     seen = set()
     left = 0
@@ -18,7 +14,7 @@ def longest_substring(s):
     return best
 
 
-print(longest_substring("abcabcbb"))  # 3
-print(longest_substring("bbbb"))      # 1
-print(longest_substring("pwwkew"))    # 3
-print(longest_substring(""))          # 0
+print(longest_substring("abcabcbb"))
+print(longest_substring("bbbb"))
+print(longest_substring("pwwkew"))
+print(longest_substring(""))

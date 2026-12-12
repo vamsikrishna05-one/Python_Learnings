@@ -1,21 +1,24 @@
-
-def prefix_sums(num):
-    n = 0
-    nums = [0]
-
-    while n < len(num):
-        nums.append(nums[n] + num[n])
-        n += 1
-
-    return nums
+"""Answer multiple inclusive range-sum queries using prefix sums."""
 
 
-def range_sum(nums, l, r):
+def prefix_sums(nums):
+    prefix = [0]
+    for number in nums:
+        prefix.append(prefix[-1] + number)
+    return prefix
+
+
+def ranged_sum(nums, queries):
     prefix = prefix_sums(nums)
-    return prefix[r + 1] - prefix[l]
+    answers = []
+
+    for start, end in queries:
+        answers.append(prefix[end + 1] - prefix[start])
+
+    return answers
 
 
-arr = [3, 1, 4, 2, 5]
-
-print("Prefix sums:", prefix_sums(arr))
-print("Range sum:", range_sum(arr, 1, 4))
+if __name__ == "__main__":
+    numbers = [2, 4, 1, 3, 5]
+    queries = [[0, 2], [1, 4]]
+    print(ranged_sum(numbers, queries))  # [7, 13]

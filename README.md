@@ -1,31 +1,42 @@
 # Python Learnings
 
-My Python problem-solving journey. This repository contains solutions I am practising and learning, with an emphasis on understanding the logic and data structures behind each problem.
+Small Python solutions from my DSA practice. Each file keeps one problem's function and a runnable example.
 
 ## Solutions
 
-| No. | Problem | Difficulty | Main concepts | File |
-|---:|---|---|---|---|
-| 1 | Range Sum Query | Easy | Arrays, prefix sums | [Range_Sum_Query.py](02_Arrays/Range_Sum_Query.py) |
-| 2 | Pivot Index | Easy | Arrays, left sum, right sum | [Pivot_Index.py](02_Arrays/Pivot_Index.py) |
-| 3 | Best Time to Buy and Sell Stock | Easy | Arrays, one-pass tracking | [Best_Time_to_Buy_and_Sell_Stock.py](02_Arrays/Best_Time_to_Buy_and_Sell_Stock.py) |
-| 4 | Contains Duplicate | Easy | Sets, lookup | [Contains_Duplicate.py](02_Arrays/Contains_Duplicate.py) |
-| 5 | Longest Substring Without Repeating Characters | Medium | Strings, sliding window, set | [Longest_Substring_Without_Repeating_Characters.py](03_Strings/Longest_Substring_Without_Repeating_Characters.py) |
-| 6 | Balanced Brackets | Easy | Stack, matching pairs | [Balanced_Brackets.py](04_Stack/Balanced_Brackets.py) |
-| 7 | Postfix Expression Evaluation | Medium | Stack, arithmetic, operand order | [Postfix_Expression_Evaluation.py](04_Stack/Postfix_Expression_Evaluation.py) |
+| Topic | Problem | Approach | Time | Extra space | File |
+|---|---|---|---:|---:|---|
+| Arrays | Best Time to Buy and Sell Stock | Track the lowest price seen and best profit | O(n) | O(1) | [Best_Time_to_Buy_and_Sell_Stock.py](02_Arrays/Best_Time_to_Buy_and_Sell_Stock.py) |
+| Arrays | Contains Duplicate | Check each value against a set | O(n) average | O(n) | [Contains_Duplicate.py](02_Arrays/Contains_Duplicate.py) |
+| Arrays | Pivot Index | Compare running left sum with the remaining right sum | O(n) | O(1) | [Pivot_Index.py](02_Arrays/Pivot_Index.py) |
+| Arrays | Range Sum Query | Build prefix sums, then subtract the prefix before the range | O(n) per query | O(n) | [Range_Sum_Query.py](02_Arrays/Range_Sum_Query.py) |
+| Arrays | Two Sum | Store earlier values and indices in a dictionary | O(n) average | O(n) | [Two_Sum.py](02_Arrays/Two_Sum.py) |
+| Arrays | Maximum Subarray Sum | Extend the current sum or start a new subarray at each value (Kadane's algorithm) | O(n) | O(1) | [Maximum_Subarray_Sum.py](02_Arrays/Maximum_Subarray_Sum.py) |
+| Arrays | Minimum Moves to Group Ones | Slide a window the size of the number of ones; count zeros inside it | O(n) | O(1) | [Minimum_Moves_Zero_One.py](02_Arrays/Minimum_Moves_Zero_One.py) |
+| Arrays | Trailing Window Averages | Recompute the sum of up to the last k values at each index | O(nk) | O(n) including output | [Sliding_Window_Averages.py](02_Arrays/Sliding_Window_Averages.py) |
+| Arrays | Maximum Sum, Fixed Window | Update the window sum by adding the new value and removing the old one | O(n) | O(1) | [Maximum_Sum_Fixed_Window.py](02_Arrays/Maximum_Sum_Fixed_Window.py) |
+| Strings | Anagram Check and Grouping | Compare frequency dictionaries; group by sorted-character signatures | O(n + m) check / O(wk log k) grouping | O(u) check / O(wk) grouping | [Anagram.py](03_Strings/Anagram.py) |
+| Strings | Palindrome | Compare characters from both ends | O(n) | O(1) | [Palindrome.py](03_Strings/Palindrome.py) |
+| Strings | First Unique Character | Count characters, then scan for the first count of one | O(n) | O(u) | [First_Unique_Character.py](03_Strings/First_Unique_Character.py) |
+| Strings | Most Frequent Character | Count frequencies; optionally sort distinct characters by count | O(n) for one / O(n + u log u) for ordered list | O(u) | [Most_Frequent_Character.py](03_Strings/Most_Frequent_Character.py) |
+| Strings | Longest Substring Without Repeating Characters | Grow a window and remove left-side characters on duplicates | O(n) average | O(u) | [Longest_Substring_Without_Repeating_Characters.py](03_Strings/Longest_Substring_Without_Repeating_Characters.py) |
+| Stack | Balanced Brackets | Push openers and match each closer with the stack top | O(n) | O(n) | [Balanced_Brackets.py](04_Stack/Balanced_Brackets.py) |
+| Stack | Postfix Evaluation | Push numbers and apply each operator to the top two values | O(n) | O(n) | [Postfix_Expression_Evaluation.py](04_Stack/Postfix_Expression_Evaluation.py) |
+| Stack | Remove Adjacent Duplicates | Pop a matching adjacent character; otherwise push it | O(n) | O(n) | [Remove_Adjacent_Duplicates.py](04_Stack/Remove_Adjacent_Duplicates.py) |
+| Stack | Daily Temperatures | Use a monotonic stack of unresolved day indices | O(n) | O(n) | [Daily_Temperatures.py](04_Stack/Daily_Temperatures.py) |
+| Queue | Recent Counter | Keep timestamps in a deque and remove entries outside the last 3000 units | O(n) total | O(n) | [Recent_Counter.py](05_Queues/Recent_Counter.py) |
+| Search | Binary Search | Halve the interval on each comparison | O(log n) | O(1) | [Binary_Search.py](06_Binary_Search/Binary_Search.py) |
 
-## Topics
+Here, `n` is the first string's length, `m` is the second string's length, `u` is the number of distinct characters, `w` is the number of words, and `k` is the maximum word length. The average-window solution intentionally follows the submitted version, which recalculates each window sum.
 
-- Arrays and prefix sums
-- Hashing with sets
-- Sliding window
-- Stack operations
-- Expression evaluation
+The fixed-size window maximum-sum problem above is different from Kadane's maximum subarray sum. Here, “Minimum Moves (Zeros/Ones)” means the minimum number of swaps to group all 1s together; it does not count adjacent-only moves.
 
-## Next practice
+## Running a solution
 
-Problems will be added here after I have worked through and understood their solutions.
+Run an individual file with Python 3, for example:
 
-## Goal
+```text
+python 03_Strings/Anagram.py
+```
 
-Strengthen problem-solving skills by understanding each solution, checking edge cases, and learning the time and space complexity instead of memorizing code.
+New solutions guard their sample output with `if __name__ == "__main__":` so importing them does not print. Some earlier files retain their original top-level examples.

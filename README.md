@@ -9,9 +9,10 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 | Arrays | Best Time to Buy and Sell Stock | Track the lowest price seen and best profit | O(n) | O(1) | [Best_Time_to_Buy_and_Sell_Stock.py](02_Arrays/Best_Time_to_Buy_and_Sell_Stock.py) |
 | Arrays | Contains Duplicate | Check each value against a set | O(n) average | O(n) | [Contains_Duplicate.py](02_Arrays/Contains_Duplicate.py) |
 | Arrays | Pivot Index | Compare running left sum with the remaining right sum | O(n) | O(1) | [Pivot_Index.py](02_Arrays/Pivot_Index.py) |
-| Arrays | Range Sum Query | Build prefix sums, then subtract the prefix before the range | O(n) per query | O(n) | [Range_Sum_Query.py](02_Arrays/Range_Sum_Query.py) |
+| Arrays | Range Sum Queries | Build prefix sums once, then answer each inclusive range by subtraction | O(n + q) | O(n + q) including output | [Range_Sum_Query.py](02_Arrays/Range_Sum_Query.py) |
 | Arrays | Two Sum | Store earlier values and indices in a dictionary | O(n) average | O(n) | [Two_Sum.py](02_Arrays/Two_Sum.py) |
 | Arrays | Maximum Subarray Sum | Extend the current sum or start a new subarray at each value (Kadane's algorithm) | O(n) | O(1) | [Maximum_Subarray_Sum.py](02_Arrays/Maximum_Subarray_Sum.py) |
+| Arrays | Two Sum in a Sorted Array | Move two pointers inward based on the current pair sum | O(n) | O(1) | [Two_Pointer_Two_Sum.py](02_Arrays/Two_Pointer_Two_Sum.py) |
 | Arrays | Minimum Moves to Group Ones | Slide a window the size of the number of ones; count zeros inside it | O(n) | O(1) | [Minimum_Moves_Zero_One.py](02_Arrays/Minimum_Moves_Zero_One.py) |
 | Arrays | Trailing Window Averages | Recompute the sum of up to the last k values at each index | O(nk) | O(n) including output | [Sliding_Window_Averages.py](02_Arrays/Sliding_Window_Averages.py) |
 | Arrays | Maximum Sum, Fixed Window | Update the window sum by adding the new value and removing the old one | O(n) | O(1) | [Maximum_Sum_Fixed_Window.py](02_Arrays/Maximum_Sum_Fixed_Window.py) |
@@ -29,7 +30,7 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 
 Here, `n` is the first string's length, `m` is the second string's length, `u` is the number of distinct characters, `w` is the number of words, and `k` is the maximum word length. The average-window solution intentionally follows the submitted version, which recalculates each window sum.
 
-The fixed-size window maximum-sum problem above is different from Kadane's maximum subarray sum. Here, “Minimum Moves (Zeros/Ones)” means the minimum number of swaps to group all 1s together; it does not count adjacent-only moves.
+The two-pointer two-sum solution requires the input list to be sorted in ascending order and returns indices in that sorted list. The fixed-size window maximum-sum problem above is different from Kadane's maximum subarray sum. Here, “Minimum Moves (Zeros/Ones)” means the minimum number of swaps to group all 1s together; it does not count adjacent-only moves.
 
 ## Running a solution
 

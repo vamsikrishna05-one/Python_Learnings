@@ -27,10 +27,13 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 | Stack | Daily Temperatures | Use a monotonic stack of unresolved day indices | O(n) | O(n) | [Daily_Temperatures.py](04_Stack/Daily_Temperatures.py) |
 | Queue | Recent Counter | Keep timestamps in a deque and remove entries outside the last 3000 units | O(n) total | O(n) | [Recent_Counter.py](05_Queues/Recent_Counter.py) |
 | Search | Binary Search | Halve the interval on each comparison | O(log n) | O(1) | [Binary_Search.py](06_Binary_Search/Binary_Search.py) |
+| Graphs | Number of Islands | Use BFS with a queue to explore and mark each connected group of land | O(R × C) | O(R × C) | [Number_of_Islands.py](07_Graphs/Number_of_Islands.py) |
 
 Here, `n` is the first string's length, `m` is the second string's length, `u` is the number of distinct characters, `w` is the number of words, and `k` is the maximum word length. The average-window solution intentionally follows the submitted version, which recalculates each window sum.
 
 The two-pointer two-sum solution requires the input list to be sorted in ascending order and returns indices in that sorted list. The fixed-size window maximum-sum problem above is different from Kadane's maximum subarray sum. Here, “Minimum Moves (Zeros/Ones)” means the minimum number of swaps to group all 1s together; it does not count adjacent-only moves.
+
+The Number of Islands solution treats only horizontal and vertical neighbours as connected. It marks visited land by changing `"1"` to `"0"`, so the input grid is modified.
 
 ## Running a solution
 

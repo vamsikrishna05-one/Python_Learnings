@@ -27,13 +27,17 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 | Stack | Daily Temperatures | Use a monotonic stack of unresolved day indices | O(n) | O(n) | [Daily_Temperatures.py](04_Stack/Daily_Temperatures.py) |
 | Queue | Recent Counter | Keep timestamps in a deque and remove entries outside the last 3000 units | O(n) total | O(n) | [Recent_Counter.py](05_Queues/Recent_Counter.py) |
 | Search | Binary Search | Halve the interval on each comparison | O(log n) | O(1) | [Binary_Search.py](06_Binary_Search/Binary_Search.py) |
-| Graphs | Number of Islands | Use BFS with a queue to explore and mark each connected group of land | O(R × C) | O(R × C) | [Number_of_Islands.py](07_Graphs/Number_of_Islands.py) |\n| Greedy | Maximize Deployment Reliability | Greedily build the answer from the highest bit down; use the cheapest required upgrades to test each bit | O(B × n log n) | O(n) | [Maximize_Deployment_Reliability.py](08_Greedy/Maximize_Deployment_Reliability.py) |
+| Graphs | Number of Islands | Use BFS with a queue to explore and mark each connected group of land | O(R × C) | O(R × C) | [Number_of_Islands.py](07_Graphs/Number_of_Islands.py) |
+| Graphs | Find All Groups of Farmland | Identify each rectangle's top-left cell, then scan right and down for its boundaries | O(R × C) | O(k) output; O(1) auxiliary | [Find_All_Groups_of_Farmland.py](07_Graphs/Find_All_Groups_of_Farmland.py) |
+| Greedy | Maximize Deployment Reliability | Greedily build the answer from the highest bit down; use the cheapest required upgrades to test each bit | O(B × n log n) | O(n) | [Maximize_Deployment_Reliability.py](08_Greedy/Maximize_Deployment_Reliability.py) |
 
-Here, `n` is the first string's length, `m` is the second string's length, `u` is the number of distinct characters, `w` is the number of words, and `k` is the maximum word length. The average-window solution intentionally follows the submitted version, which recalculates each window sum.
+Here, R and C are the number of rows and columns, k is the number of farmland groups, n is the input size for one-dimensional problems, m is the second string's length, u is the number of distinct characters, w is the number of words, and B is the number of bits considered.
 
 The two-pointer two-sum solution requires the input list to be sorted in ascending order and returns indices in that sorted list. The fixed-size window maximum-sum problem above is different from Kadane's maximum subarray sum. Here, “Minimum Moves (Zeros/Ones)” means the minimum number of swaps to group all 1s together; it does not count adjacent-only moves.
 
-The Number of Islands solution treats only horizontal and vertical neighbours as connected. It marks visited land by changing `"1"` to `"0"`, so the input grid is modified.
+The Number of Islands solution treats only horizontal and vertical neighbours as connected. It marks visited land by changing "1" to "0", so the input grid is modified.
+
+The farmland solution relies on the problem guarantee that each group is rectangular and that different groups are not four-directionally adjacent. It leaves the input matrix unchanged.
 
 ## Running a solution
 

@@ -20,6 +20,7 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 | Strings | Palindrome | Compare characters from both ends | O(n) | O(1) | [Palindrome.py](03_Strings/Palindrome.py) |
 | Strings | First Unique Character | Count characters, then scan for the first count of one | O(n) | O(u) | [First_Unique_Character.py](03_Strings/First_Unique_Character.py) |
 | Strings | Most Frequent Character | Count frequencies; optionally sort distinct characters by count | O(n) for one / O(n + u log u) for ordered list | O(u) | [Most_Frequent_Character.py](03_Strings/Most_Frequent_Character.py) |
+| Strings | Minimum Deletions for K Distinct Characters | Count frequencies and remove the least frequent characters using a min heap or a 26-letter frequency array | O(n + d log d) heap / O(n) array | O(d) heap / O(1) array | [Minimum_Deletions_for_K_Distinct_Characters.py](03_Strings/Minimum_Deletions_for_K_Distinct_Characters.py) |
 | Strings | Longest Substring Without Repeating Characters | Grow a window and remove left-side characters on duplicates | O(n) average | O(u) | [Longest_Substring_Without_Repeating_Characters.py](03_Strings/Longest_Substring_Without_Repeating_Characters.py) |
 | Stack | Balanced Brackets | Push openers and match each closer with the stack top | O(n) | O(n) | [Balanced_Brackets.py](04_Stack/Balanced_Brackets.py) |
 | Stack | Postfix Evaluation | Push numbers and apply each operator to the top two values | O(n) | O(n) | [Postfix_Expression_Evaluation.py](04_Stack/Postfix_Expression_Evaluation.py) |

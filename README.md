@@ -32,6 +32,7 @@ Small Python solutions from my DSA practice. Each file keeps one problem's funct
 | Graphs | Find All Groups of Farmland | Identify each rectangle's top-left cell, then scan right and down for its boundaries | O(R × C) | O(k) output; O(1) auxiliary | [Find_All_Groups_of_Farmland.py](07_Graphs/Find_All_Groups_of_Farmland.py) |
 | Greedy | Maximize Deployment Reliability | Greedily build the answer from the highest bit down; use the cheapest required upgrades to test each bit | O(B × n log n) | O(n) | [Maximize_Deployment_Reliability.py](08_Greedy/Maximize_Deployment_Reliability.py) |
 | Dictionaries | Contact Book | Add, update, format, rename, search, and count contacts by group using nested dictionaries | Varies by operation | O(n) for search and group counts | [Contact_Book.py](09_Dictionaries/Contact_Book.py) |
+| Tuples | Release Version Checker | Compare semantic versions and create major, minor, and patch releases using tuples | O(n log n) for sorting releases | O(n) | [Release_Version_Checker.py](10_Tuples/Release_Version_Checker.py) |
 
 Here, R and C are the number of rows and columns, k is the number of farmland groups, n is the input size for one-dimensional problems, m is the second string's length, u is the number of distinct characters, w is the number of words, and B is the number of bits considered.
 
